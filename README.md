@@ -25,6 +25,8 @@ A **private, synthetic-data** establishment and vacancy authorisation prototype.
 
 **Status:** development build for controlled testing. No live organisational data or deployment is presented here. Governance decisions, acceptance and benefits remain subject to validation.
 
+[Read the public, synthetic-data workforce case study](case-studies/workforce-intelligence.md)
+
 ### SEATVISION — independent 3D experience concept
 
 <img src="assets/seatvision.jpg" alt="Illustrative SEATVISION 3D court view shown from a spectator seat" width="100%">

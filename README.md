@@ -1,76 +1,42 @@
-# João Branquinho
+<a href="https://joaobranquinho81.github.io/seatvision-app/">
+  <img src="assets/banner.jpg" alt="João Branquinho. I design and build web experiences you can try before you commit. Creator of SEATVISION." width="100%">
+</a>
 
-**Workforce intelligence · Digital transformation · Data products · Applied analytics**
+### Hi, I'm João 👋
 
-### Connecting the dots between workforce, finance, operations and technology
+I design and build web experiences that let people try something before they commit to it: places you can look around in 3D, sound that changes with where you stand, and interfaces tested to work for everyone.
 
-I work on problems where the quality of a decision depends on bringing several sources of information together, checking what they really mean and making the result useful. My interests span **NHS workforce and establishment intelligence, digital product development, data quality, predictive modelling and machine-learning research**.
+- 🎾 Building **[SEATVISION](https://github.com/joaobranquinho81/seatvision-app)**, a seat explorer for Centre Court: see the view from a seat before you buy the ticket
+- 🧭 Taking ideas from the first question to a tested release
+- 🔊 Exploring how sound on the web can change with where you sit
+- 🤝 Open to collaborating on 3D, audio and accessible web projects
 
-I also build independent data and technology projects in sport and fitness — including a worldwide Brazilian Jiu-Jitsu database and a national UK gym and personal trainer intelligence platform.
+### Featured project
 
-## Professional focus — workforce and operational intelligence
+<a href="https://joaobranquinho81.github.io/seatvision-app/"><img src="assets/seatvision.jpg" alt="SEATVISION: Centre Court seen from a Level 3 seat, with spectators in front and the players on court" width="100%"></a>
 
-### Establishment control, vacancies and recruitment authorisation
+**[SEATVISION](https://github.com/joaobranquinho81/seatvision-app)** runs in the browser. Choose a level, gangway and row to see Centre Court from that seat in 3D, hear a live rally from where you sit, switch seats to compare and check the day's indicative price range, then follow the link to the official ticket site.
 
-Working on approaches to **funded establishment reconciliation, vacancy control and vacancy authorisation**, connecting finance, payroll, staff-in-post records and recruitment requests. The focus is on clear approval authority, defensible costing, exception handling and an auditable decision trail.
+**[▶ Try the live demo](https://joaobranquinho81.github.io/seatvision-app/)** · **[View the code](https://github.com/joaobranquinho81/seatvision-app)**
 
-A private development prototype uses **synthetic test data**. No organisation-specific live records, operational approval or realised financial savings are claimed here.
+| 🏟️ 2 courts and the grounds | 🔊 25 court sound clips | 🎙️ 105 umpire calls | ✅ 311 automated checks |
+|:---:|:---:|:---:|:---:|
 
-**[Read the workforce intelligence case study](case-studies/workforce-intelligence.md)**
+### What I do
 
-### Sickness, attendance intelligence and modelling
+| | Skill | In SEATVISION |
+|:---:|---|---|
+| 🧭 | **Product and UX design** | One idea, "experience the view before you buy", shaped into a journey from choosing a seat to the official ticket site |
+| 🧊 | **3D web** (three.js, WebGL) | A stadium with seated crowds, rendered live in the browser |
+| 🔊 | **Web audio** | Court sounds placed by their distance from your seat, and an umpire who calls the score once the applause dies away |
+| ♿ | **Testing and accessibility** | Browser checks in Chromium and WebKit, automated accessibility scans, 44 px tap targets on the main controls and respect for the reduced-motion setting |
 
-Exploring **sickness absence trends, workforce attendance, forecasting, scenarios and decision support** — including where statistical modelling and machine learning may improve insight. My emphasis is on data definitions, source quality, model validation, explainability, appropriate safeguards and the distinction between an analytical signal and a management decision.
+### Tools and technologies
 
-The private Attendance Intelligence project includes an offline, synthetic-data absence analysis prototype. Predictive and ML work is **research and development**, not a deployed decision system or a claim of independently validated forecast accuracy.
+<img src="assets/tools.svg" alt="Tools: three.js, WebGL, glTF, JavaScript, HTML5, CSS, Web Audio, Node.js, Python, FFmpeg, Playwright, axe-core, GitHub Actions, Git" width="720">
 
-### Data quality, automation and responsible development
+### Get in touch
 
-I favour reproducible analysis, traceable assumptions, reconciled datasets, clearly defined success measures and honest reporting of failed or incomplete tests. I look for **practical, low-cost solutions** that help people act on reliable information.
+Questions or ideas about SEATVISION? [Open an issue](https://github.com/joaobranquinho81/seatvision-app/issues) on the project.
 
-## Independent projects — global sport and UK fitness data
-
-### 🌍 World BJJ Intelligence — a global BJJ database
-
-**My ambition is to build the world's largest and most accurate verified Brazilian Jiu-Jitsu database.**
-
-The work brings together **academies, athletes, competitions, match-level results, geography and technical knowledge**, with source tracking, deduplication, historical versions and explicit confidence levels. It is being designed to support an international academy map, participation research, competition intelligence and coach-reviewed technical learning.
-
-This is a **development goal, not a claim that a world-leading ranking has already been achieved**. I am building towards comprehensive, independently checkable coverage while retaining a clear distinction between verified records and incomplete or reported data.
-
-**[Read the World BJJ Intelligence project overview](case-studies/world-bjj-intelligence.md)**
-
-### 🇬🇧 UK Fitness Intelligence — gyms and personal trainers
-
-Developing a national intelligence resource intended to be **among the most current and accurately verified lists of gyms and personal trainers in the UK**, spanning England, Scotland, Wales and Northern Ireland.
-
-The project investigates gym branches, trainer profiles, locations, qualifications, pricing where published and changes over time. The aim is a **postcode-searchable, source-backed dataset** with coverage analysis, duplicate detection and transparent freshness indicators — not another static directory that assumes its records are correct.
-
-UK-wide completeness and continuously current coverage have **not yet been independently established**.
-
-**[Read the UK Fitness Intelligence project overview](case-studies/uk-fitness-intelligence.md)**
-
-### 🎾 SEATVISION — interactive 3D portfolio prototype
-
-<img src="assets/seatvision.jpg" alt="SEATVISION illustrative 3D seat perspective; independent portfolio concept" width="100%">
-
-An independent browser-based seat-view exploration concept using **three.js, WebGL, Web Audio, responsive UX and Playwright**. Its purpose is to demonstrate product thinking, 3D experience design and testable user journeys.
-
-**Release status: not production-approved.** Physical iPhone acceptance, full media-rights assurance and final release gates remain open. All seat and price information is illustrative.
-
-**[Explore the public SEATVISION code and limitations](https://github.com/joaobranquinho81/seatvision-app)**
-
-## How I work
-
-- **Start with the question and decision**, not the dashboard or technology.
-- **Reconcile before reporting** — missing or conflicting evidence should stay visible.
-- **Build, test and challenge assumptions** using transparent methods and realistic acceptance criteria.
-- **Separate prototypes from production**, model predictions from facts and ambition from independently verified outcomes.
-
-**Tools and methods:** Python, SQL, data modelling, spreadsheets, automation, statistical analysis, machine-learning exploration, JavaScript, web development, GitHub, Playwright and evidence-led QA. The technology depends on the problem.
-
-## Areas for collaboration
-
-Workforce and operational intelligence · Digital transformation · Data governance · Product development · Responsible predictive analytics · BJJ research and sports data · UK fitness intelligence.
-
-<sub>All projects described here are portfolio, research or controlled-development activities unless specifically stated otherwise. Private repositories, employers' records and identifiable workforce data are not published here. Project inclusion does not imply NHS or other institutional endorsement. SEATVISION is independent of Wimbledon, The Championships and the AELTC; no trademark affiliation is claimed.</sub>
+<sub>SEATVISION is an independent concept, not affiliated with or endorsed by Wimbledon or the AELTC. Tool icons from Simple Icons (CC0); the logos are trademarks of their owners.</sub>

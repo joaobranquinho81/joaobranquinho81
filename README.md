@@ -1,42 +1,59 @@
-<a href="https://joaobranquinho81.github.io/seatvision-app/">
-  <img src="assets/banner.jpg" alt="João Branquinho. I design and build web experiences you can try before you commit. Creator of SEATVISION." width="100%">
-</a>
+<img src="assets/banner.jpg" alt="SEATVISION portfolio artwork: an example of an interactive product concept by João Branquinho" width="100%">
 
-### Hi, I'm João 👋
+# João Branquinho
 
-I design and build web experiences that let people try something before they commit to it: places you can look around in 3D, sound that changes with where you stand, and interfaces tested to work for everyone.
+**Operational intelligence · Digital product development · Decision support**
 
-- 🎾 Building **[SEATVISION](https://github.com/joaobranquinho81/seatvision-app)**, a seat explorer for Centre Court: see the view from a seat before you buy the ticket
-- 🧭 Taking ideas from the first question to a tested release
-- 🔊 Exploring how sound on the web can change with where you sit
-- 🤝 Open to collaborating on 3D, audio and accessible web projects
+I connect the dots between **workforce, finance, operations and technology**. My focus is turning complex questions into clearer decisions, useful workflows and products that can be tested rather than just described.
 
-### Featured project
+I work across problem definition, data quality, product design, automation, user experience and independent verification. I also build experimental web experiences to explore how people interact with information.
 
-<a href="https://joaobranquinho81.github.io/seatvision-app/"><img src="assets/seatvision.jpg" alt="SEATVISION: Centre Court seen from a Level 3 seat, with spectators in front and the players on court" width="100%"></a>
+## Where I focus
 
-**[SEATVISION](https://github.com/joaobranquinho81/seatvision-app)** runs in the browser. Choose a level, gangway and row to see Centre Court from that seat in 3D, hear a live rally from where you sit, switch seats to compare and check the day's indicative price range, then follow the link to the official ticket site.
+| Area | What matters |
+|---|---|
+| **Workforce & operational intelligence** | Making establishment, capacity, cost and workflow information useful for decisions |
+| **Product development** | Translating an operational problem into a working prototype, with explicit assumptions and acceptance criteria |
+| **Data & governance** | Reconciliation, traceability, data quality, controls and evidence rather than unsupported claims |
+| **UX & technology** | Accessible interfaces, interactive 3D, web audio, mobile usability and repeatable testing |
 
-**[▶ Try the live demo](https://joaobranquinho81.github.io/seatvision-app/)** · **[View the code](https://github.com/joaobranquinho81/seatvision-app)**
+## Selected work
 
-| 🏟️ 2 courts and the grounds | 🔊 25 court sound clips | 🎙️ 105 umpire calls | ✅ 311 automated checks |
-|:---:|:---:|:---:|:---:|
+### Workforce Intelligence — controlled prototype
 
-### What I do
+A **private, synthetic-data** establishment and vacancy authorisation prototype. It explores how to reconcile funded establishment, payroll and staff-in-post information; cost a request; make approval responsibilities explicit; and record the evidence behind decisions.
 
-| | Skill | In SEATVISION |
-|:---:|---|---|
-| 🧭 | **Product and UX design** | One idea, "experience the view before you buy", shaped into a journey from choosing a seat to the official ticket site |
-| 🧊 | **3D web** (three.js, WebGL) | A stadium with seated crowds, rendered live in the browser |
-| 🔊 | **Web audio** | Court sounds placed by their distance from your seat, and an umpire who calls the score once the applause dies away |
-| ♿ | **Testing and accessibility** | Browser checks in Chromium and WebKit, automated accessibility scans, 44 px tap targets on the main controls and respect for the reduced-motion setting |
+**Status:** development build for controlled testing. No live organisational data or deployment is presented here. Governance decisions, acceptance and benefits remain subject to validation.
 
-### Tools and technologies
+### SEATVISION — independent 3D experience concept
 
-<img src="assets/tools.svg" alt="Tools: three.js, WebGL, glTF, JavaScript, HTML5, CSS, Web Audio, Node.js, Python, FFmpeg, Playwright, axe-core, GitHub Actions, Git" width="720">
+<img src="assets/seatvision.jpg" alt="Illustrative SEATVISION 3D court view shown from a spectator seat" width="100%">
 
-### Get in touch
+An interactive browser-based concept for exploring an *illustrative* seat view, comparing perspectives and experiencing spatial court audio. It combines **three.js / WebGL, Web Audio, responsive UX and Playwright browser checks**.
 
-Questions or ideas about SEATVISION? [Open an issue](https://github.com/joaobranquinho81/seatvision-app/issues) on the project.
+**Status: portfolio prototype, not an approved production release.** Public code and a preview deployment exist, but physical-iPhone performance, accessibility acceptance and third-party asset rights still need final sign-off. View geometry, pricing and obstructions are illustrative; this is not a ticket booking service.
 
-<sub>SEATVISION is an independent concept, not affiliated with or endorsed by Wimbledon or the AELTC. Tool icons from Simple Icons (CC0); the logos are trademarks of their owners.</sub>
+[Explore the public SEATVISION repository and its limitations](https://github.com/joaobranquinho81/seatvision-app)
+
+### BJJ Performance Intelligence — private research prototype
+
+A structured personal Brazilian Jiu-Jitsu research database for match observations, technique vocabulary and coach annotations. The project separates **recorded observations, draft analysis and coach-validated findings**. The research is ongoing, and the underlying repository is private.
+
+## How I approach delivery
+
+1. **Start with the decision.** Define the question, user, constraints and intended benefit.
+2. **Make evidence inspectable.** Keep sources, assumptions, test results and open issues separate.
+3. **Build within constraints.** Prefer simple, maintainable approaches and measurable outcomes.
+4. **Test before claiming readiness.** Automated checks are useful, but they are not a substitute for physical-device testing, expert review or authorisation.
+
+## Tools and technologies
+
+<img src="assets/tools.svg" alt="Tools used in selected prototypes: three.js, WebGL, glTF, JavaScript, HTML5, CSS, Web Audio, Node.js, Python, FFmpeg, Playwright, axe-core, GitHub Actions and Git" width="720">
+
+My focus is the **problem and the evidence**, not the tool used.
+
+## Collaboration
+
+Interested in workforce and operational intelligence, product development, data quality or thoughtful interactive experiences. For SEATVISION-specific technical feedback, you can [open an issue](https://github.com/joaobranquinho81/seatvision-app/issues).
+
+<sub>Projects described here are portfolio or research prototypes; their inclusion does not imply employer endorsement, production approval or independent certification. SEATVISION is an independent concept, not affiliated with or endorsed by Wimbledon, The Championships or the AELTC. Tool-icon artwork is credited to Simple Icons; trademarks belong to their respective owners.</sub>
